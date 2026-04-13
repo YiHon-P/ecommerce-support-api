@@ -134,19 +134,6 @@ sudo systemctl enable ecommerce-api
 sudo systemctl start ecommerce-api
 ```
 
-## 📈 定价策略建议
-
-- **免费版**: 每天 50 次请求（吸引试用）。
-- **专业版**: $10/月，无限次 + 优先支持。
-- **企业版**: $50/月，定制回复模板 + 批量处理 + SLA 保障。
-
-## 🤝 贡献
-
-欢迎提交 Issue 和 Pull Request！
-
-## 📄 许可证
-
-MIT License
 
 ---
 
